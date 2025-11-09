@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LanServe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Light theme high-contrast palette -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/textOnLight</item>
+        <item name="colorOnBackground">@color/textOnLight</item>
+        <item name="colorOnPrimary">@color/textOnDark</item>
+        <item name="android:textColorPrimary">@color/textOnLight</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+    </style>
+
+    <style name="Theme.LanServe" parent="Base.Theme.LanServe" />
+    
+    <!-- Theme overlay for dark backgrounds (gradient header) -->
+    <style name="TextOnDark" parent="ThemeOverlay.MaterialComponents.Dark">
+        <item name="colorOnSurface">@color/textOnDark</item>
+        <item name="android:textColor">@color/textOnDark</item>
+        <item name="android:textColorPrimary">@color/textOnDark</item>
+    </style>
+</resources>

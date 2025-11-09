@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#555879</color>
+    <color name="secondary">#98A1BC</color>
+    <color name="background">#F4EBD3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="accent">#DED3C4</color>
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#555879</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="colorError">#B00020</color>
+    
+    <!-- Contrast-aware text colors -->
+    <color name="textOnLight">#111111</color>
+    <color name="textOnDark">#FFFFFF</color>
+    
+    <!-- Legacy names for compatibility -->
+    <color name="colorPrimary">@color/primary</color>
+    <color name="colorPrimaryDark">@color/primary</color>
+    <color name="colorAccent">@color/accent</color>
+</resources>
