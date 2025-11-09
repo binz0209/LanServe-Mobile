@@ -1,6 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.LanServe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Base.Theme.LanServe" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Light theme high-contrast palette -->
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
@@ -12,6 +12,10 @@
         <item name="colorOnPrimary">@color/textOnDark</item>
         <item name="android:textColorPrimary">@color/textOnLight</item>
         <item name="android:textColorSecondary">@color/textSecondary</item>
+        
+        <!-- Bottom Navigation colors for Material 3 -->
+        <item name="colorSurfaceVariant">@color/surface</item>
+        <item name="colorOnSurfaceVariant">@color/textSecondary</item>
     </style>
 
     <style name="Theme.LanServe" parent="Base.Theme.LanServe" />
